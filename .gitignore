@@ -4,3 +4,4 @@ package.json
 convert.mjs
 .claude/
 images/logo.pdf
+genassets.mjs

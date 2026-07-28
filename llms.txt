@@ -1,0 +1,29 @@
+# RKD Tech Group
+
+> RKD Tech Group is a US-based technology framework company. We design, build, and launch websites, mobile apps (iOS & Android), desktop software, data & analytics systems, dashboards, cloud infrastructure, networking, hardware integrations, and cybersecurity solutions. We also build and own our own apps and take them to market.
+
+## Key facts
+
+- Built in the USA — all development, design, and support done on American soil
+- Plain-English communication — no tech jargon
+- Every project starts with a full blueprint and appraisal before any code is written
+- Partnership and investment options available — we can build and grow products together with founders
+- Contact: hello@rkdtechgroup.com
+- Website: https://www.rkdtechgroup.com
+
+## Services
+
+- Website development (custom web platforms, full-stack web applications)
+- Mobile app development (iOS and Android, App Store and Google Play launch)
+- Desktop software (Windows, Mac, cross-platform)
+- Data & analytics (ETL workflows, data warehousing, real-time analytics)
+- Dashboards (business intelligence, custom reporting)
+- Cloud infrastructure (AWS, Google Cloud, Azure)
+- Networking (LAN/WAN design, network security monitoring)
+- Hardware (procurement, setup, systems integration)
+- Cybersecurity (vulnerability assessments, penetration testing, security audits, monitoring)
+
+## Our apps
+
+- What's in Your Wardrobe — AI-powered personal style assistant (mobile)
+- Table for 2 — date-night planning and restaurant discovery app for couples (mobile)
